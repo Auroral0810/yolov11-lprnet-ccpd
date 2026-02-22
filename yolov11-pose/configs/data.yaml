@@ -1,0 +1,14 @@
+# configs/data.yaml
+
+path: path/to/datasets/CCPD # 示例：/root/autodl-tmp/license_plate/datasets/CCPD
+
+train: train/images
+val: val/images
+test: test/images
+
+names:
+  0: license_plate
+
+# ===== YOLOv11-Pose配置 =====
+kpt_shape: [4, 3]   # 4个关键点，每个(x, y, visibility),表示x,y坐标和可见性
+flip_idx: [1, 0, 3, 2]  # 数据增强水平翻转时关键点映射，表示左上，右上，右下，左下

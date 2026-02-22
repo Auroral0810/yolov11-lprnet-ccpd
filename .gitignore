@@ -1,0 +1,35 @@
+# pycache
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# 环境依赖和系统文件
+.env
+.venv/
+env/
+venv/
+.DS_Store
+
+# 日志和结果
+*.log
+*.out
+
+# 训练得到的权重文件
+runs/
+weights/
+*.pth
+*.pt
+
+# 检查点和临时文件
+checkpoint/
+exp*/
+*.ckpt
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# 输出和可视化生成物
+yolov11-pose/static/
+# 可添加更多自定义缓存/结果目录

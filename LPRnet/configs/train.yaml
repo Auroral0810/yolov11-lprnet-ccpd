@@ -1,0 +1,7 @@
+# configs/train.yaml
+data:
+  root: path/to/datasets/CCPD_LPRNet # 示例：/root/autodl-tmp/license_plate_lprnet/datasets/CCPD_LPRNet
+  chars_file: characters_list.txt
+  train_split: train
+  val_split: val
+  test_split: test
