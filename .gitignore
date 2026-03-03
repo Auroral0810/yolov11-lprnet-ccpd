@@ -18,9 +18,20 @@ venv/
 
 # 训练得到的权重文件
 runs/
-weights/
+# 忽略 weights 目录下的所有文件，但不包括推理用权重
+weights/**
+!weights/
+!weights/inference/
+!weights/inference/weights/
+!weights/inference/weights/LPRnet.pt
+!weights/inference/weights/yolov11-pose.pt
 *.pth
 *.pt
+
+# 排除推理用的权重文件（要求排除，不忽略）
+!inference/weights/LPRnet.pt
+!inference/weights/yolov11-pose.pt
+
 
 # 检查点和临时文件
 checkpoint/
